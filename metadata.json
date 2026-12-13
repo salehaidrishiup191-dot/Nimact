@@ -1,0 +1,6 @@
+{
+  "name": "NIMACT Browser",
+  "description": "Fast, secure Chromium-powered Android internet browser with multi-tab management, private browsing, encrypted password & autofill vault, download manager, and optional cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
